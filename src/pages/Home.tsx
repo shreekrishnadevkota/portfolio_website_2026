@@ -1,16 +1,16 @@
-import React from "react";
-import logo from "../assets/logo/meologo.png";
+
 import ProjectCard from "../component/ProjectCard";
 import TechStack from "../component/TechStack";
 import "../index.css";
 import { Link } from "react-router";
-import Projects from "./Projects";
 import heropic from "../assets/logo/heroImg.jpeg";
 import ParticleSphere from "../component/ParticleSphere";
+import AboutCard from "../component/AboutCard";
+import LearningTimeline from "../component/LearningTimeline";
 const Home = () => {
   return (
     <div className="min-h-screen  px-3 md:px-5 z-0 md:px-[100px]">
-      <div className="grid-row-1 py-[90px] px-[50px] md:flex md:gap-10 md:px-[200px]">
+      <div className="grid-row-1 pb-[90px] pt-[150px] px-[50px] md:flex md:gap-10 h-[90%] md:px-[200px]">
 
 
         {/* ascii sphear section  */}
@@ -53,39 +53,7 @@ const Home = () => {
 
       <div className="grid-row-2 gap-4 md:gap-4 md:grid md:grid-cols-[1fr_1fr]">
         {/* about section  */}
-        <div
-          className="relative isolate overflow-hidden rounded-2xl
-            bg-bg-card border-2 border-border-default hover:border-border-hover p-3 shadow-[inset_0_0_35px_10px_rgba(139,92,246,0.22) hover:shadow-[0_0_20px_rgba(147,51,234,0.35)] "
-        >
-          <div className="flex justify-between">
-            <h1
-              className="
-            text-text-primary 
-            font-bold 
-            text-card-title "
-            >
-              About Me
-            </h1>
-            <button>➡️</button>
-          </div>
-
-          <div className="grid grid-cols-[1fr_1fr] pt-2 gap-2">
-            <div className="">
-              <img
-                src={heropic}
-                alt="profile"
-                className=" bg-white rounded-2xl h-[100%]  w-[100%]] "
-              />
-            </div>
-            <div className="">
-              <p className="text-accent font-bold">Developer.MERN Stack</p>
-              <p className="text-text-secondary pt-2">
-                I`m a passionate developer who loves building and learning new
-                things.
-              </p>
-            </div>
-          </div>
-        </div>
+        <AboutCard/>
         {/* test project card */}
         <div className=" rounded-2xl  mt-3 md:mt-0 bg-bg-card border-2 border-border-default hover:border-border-hover px-2 py-3 hover:shadow-[0_0_20px_rgba(147,51,234,0.35)] ">
           <h1 className="font-bold text-text-primary text-card-title pl-1">
@@ -100,7 +68,9 @@ const Home = () => {
 
       {/* tech stack section  */}
 
-      <TechStack />
+      {/* <TechStack /> */}
+
+      <LearningTimeline/>
     </div>
   );
 };
